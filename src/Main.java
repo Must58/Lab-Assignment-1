@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         try {
-            ArrayList<Student> array = new ArrayList<Student>();
+            ArrayList<Student> array = new ArrayList<>();
             Scanner students = new Scanner(System.in);
             System.out.println("Enter 5-10 students: ");
             int count = students.nextInt();
